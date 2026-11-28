@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pricing — Brand by G</title>
-<meta name="description" content="Website builds from $2,500, Be Found for Google search and maps from $1,500, and an optional $75/mo care plan. Every price listed, no contracts.">
+<meta name="description" content="Website builds from $2,500, Be Found for Google search and maps from $1,500, and optional care plans from $49/mo. Every price listed, no contracts.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://b0to1q.github.io/BRAND-BY-G/pricing.html">
 <meta property="og:title" content="Brand by G">
-<meta property="og:description" content="Website builds from $2,500, Be Found for Google search and maps from $1,500, and an optional $75/mo care plan. Every price listed, no contracts.">
+<meta property="og:description" content="Website builds from $2,500, Be Found for Google search and maps from $1,500, and optional care plans from $49/mo. Every price listed, no contracts.">
 <meta property="og:image" content="https://b0to1q.github.io/BRAND-BY-G/og.png?v=6">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -288,6 +288,21 @@ a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4p
 .hab .portrait{max-width:none;border-radius:12px}
 .hab p{font-size:17px;margin:12px 0 18px;max-width:56ch}
 .pagehead{padding:clamp(40px,6vw,80px) 0 0}
+
+/* care plan tiers */
+.price .from{font-family:var(--text);font-stretch:100%;font-weight:500;letter-spacing:0;font-size:.32em;opacity:.7;margin-right:4px}
+.care{margin-top:clamp(40px,5vw,64px)}
+.cgrid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px;align-items:stretch}
+@media(max-width:860px){.cgrid3{grid-template-columns:minmax(0,1fr)}}
+.tier{position:relative;background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:24px 22px 26px;display:flex;flex-direction:column;gap:6px}
+.tier.pick{border:2px solid var(--ink)}
+.tflag{position:absolute;top:-12px;left:20px;margin:0;background:var(--ink);color:var(--bg);font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px}
+.tier h4{margin:0;font-size:18px}
+.tp{margin:2px 0 0;font-family:var(--disp);font-weight:900;font-stretch:118%;letter-spacing:-.03em;font-size:clamp(30px,3.4vw,40px);line-height:1}
+.tp small{font-family:var(--text);font-stretch:100%;font-weight:500;letter-spacing:0;font-size:14px;opacity:.7;margin-left:2px}
+.tdesc{margin:4px 0 6px;color:var(--soft)}
+.tier ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.care .fine{margin-top:18px}
 </style>
 </head>
 <body>
@@ -339,18 +354,60 @@ a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4p
       </div>
       <div class="plan">
         <p class="step">3 · Keep it fresh</p>
-        <h2>Care plan</h2>
-        <p class="price">$75</p>
+        <h2>Care plans</h2>
+        <p class="price"><small class="from">from </small>$49</p>
         <p class="pnote">Per month, per site · cancel anytime</p>
-        <p class="pdesc">Small updates, like new photos, hours, prices or a changed service, so the site never goes stale.</p>
+        <p class="pdesc">Small updates and regular checks, so the site never goes stale or quietly breaks.</p>
         <ul>
-          <li><strong>Up to 4 small updates a month.</strong> One update is one change, like swapping photos or new hours</li>
-          <li>Done within 2 business days</li>
-          <li>Unused updates don't roll over</li>
-          <li>New pages, new sections and redesigns are quoted first</li>
-          <li>Add monthly content for $300 a month: 2 new blog posts or town pages each month</li>
+          <li>Essential, Standard or Priority</li>
+          <li>From 1 to 8 small updates a month</li>
+          <li>Monthly checks that your site, forms and links work</li>
+          <li><a href="#care">Compare care plans</a></li>
         </ul>
       </div>
+    </div>
+    <div class="care" id="care">
+      <h3>Care plans</h3>
+      <p class="sub">Pick the level of help you want. Switch or cancel any month.</p>
+      <div class="cgrid3">
+        <div class="tier">
+          <h4>Essential</h4>
+          <p class="tp">$49<small>/mo</small></p>
+          <p class="tdesc">For a site that mostly stays the same.</p>
+          <ul>
+            <li><strong>1 small update a month</strong></li>
+            <li>Monthly check that your site, forms and links work</li>
+            <li>Domain and security renewals watched, so nothing lapses</li>
+            <li>Done within 3 business days</li>
+          </ul>
+        </div>
+        <div class="tier pick">
+          <p class="tflag">Most popular</p>
+          <h4>Standard</h4>
+          <p class="tp">$99<small>/mo</small></p>
+          <p class="tdesc">For a business that changes with the seasons.</p>
+          <ul>
+            <li><strong>Up to 4 small updates a month</strong></li>
+            <li>Everything in Essential</li>
+            <li>A monthly lead report: calls, texts and estimate requests from your site</li>
+            <li>One Google profile update a month</li>
+            <li>Done within 2 business days</li>
+          </ul>
+        </div>
+        <div class="tier">
+          <h4>Priority</h4>
+          <p class="tp">$179<small>/mo</small></p>
+          <p class="tdesc">For a busy business that wants it handled.</p>
+          <ul>
+            <li><strong>Up to 8 small updates a month</strong></li>
+            <li>Everything in Standard</li>
+            <li>Seasonal refresh: new photos and offers each season</li>
+            <li>A speed and Google check every quarter</li>
+            <li>Done within 1 business day</li>
+          </ul>
+        </div>
+      </div>
+      <p class="fine">On every plan: one update is one change, like swapping photos or new hours. Unused updates don't roll over. New pages, new sections and redesigns are quoted first. The lead report needs Analytics &amp; lead tracking set up. Add monthly content for $300 a month: 2 new blog posts or town pages.</p>
     </div>
     <div class="terms">
       <h3>Straight terms</h3>
@@ -367,14 +424,17 @@ a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4p
     </div>
     <div class="addons">
       <h3>Add-ons</h3>
-      <p class="sub">The rest of your brand, so it matches everywhere your name shows up.</p>
+      <p class="sub">Extras you can add to any project, one at a time. Each has one clear price.</p>
       <div class="agrid">
         <div class="add"><h4>Logo refresh</h4><p class="ap">from $350 <small>per logo</small></p><p>A cleaner, sharper version of the logo you already have, ready for signs, shirts and the web.</p><p class="eg">Done for <strong>Bridge 9 Barber Co.</strong></p></div>
         <div class="add"><h4>Email signature</h4><p class="ap">$150 <small>per design</small></p><p>Your logo, name, number and links at the bottom of every email, built to look right in Gmail and Outlook.</p><p class="eg">Done for <strong>Hafele</strong></p></div>
         <div class="add"><h4>Share &amp; social images</h4><p class="ap">$200 <small>per set of 3</small></p><p>The picture that shows up when your link is texted or posted, plus a matching profile and cover image.</p><p class="eg">Done for <strong>Hafele</strong></p></div>
         <div class="add"><h4>Domain &amp; Google setup</h4><p class="ap">$200 <small>one-time</small></p><p>Your own .com, connected and secure, with your business details set up so Google can read them. The domain itself is yours to pay for, usually yearly.</p><p class="eg">Done for <strong>Hafele</strong></p></div>
+        <div class="add"><h4>Analytics &amp; lead tracking</h4><p class="ap">$250 <small>one-time</small></p><p>Google Analytics set up to count what matters: calls, texts and estimate requests from your site, not just visits. Includes a privacy page.</p><p class="eg">Done for <strong>Hafele</strong></p></div>
+        <div class="add"><h4>Security &amp; privacy check</h4><p class="ap">$150 <small>per check</small></p><p>Every link, form and claim on your site checked, nothing private left exposed, and every account confirmed in your name.</p><p class="eg">Done for <strong>Hafele</strong></p></div>
+        <div class="add"><h4>QR code short link</h4><p class="ap">$50 <small>each</small></p><p>A short, printable link and QR code for door hangers, trucks and cards that opens your estimate form or your Google reviews.</p><p class="eg">Done for <strong>Hafele</strong></p></div>
         <div class="add"><h4>Extra blog post or town page</h4><p class="ap">$150 <small>each</small></p><p>One more how-to post or town page, written for your customers and built to show up on Google. Same rate as the monthly content plan.</p><p class="eg">Pairs with <strong>Be Found</strong></p></div>
-        <div class="add"><h4>Google profile update</h4><p class="ap">$75 <small>per update</small></p><p>New photos, services, hours or a seasonal post on your Google Business Profile, so your listing stays as fresh as your site.</p><p class="eg">On the <strong>care plan</strong>, counts as one of your 4 monthly updates</p></div>
+        <div class="add"><h4>Google profile update</h4><p class="ap">$75 <small>per update</small></p><p>New photos, services, hours or a seasonal post on your Google Business Profile, so your listing stays as fresh as your site.</p><p class="eg">Included once a month on the <strong>Standard</strong> and <strong>Priority</strong> care plans</p></div>
       </div>
     </div>
     <p class="fine">Paid ads aren't part of the offer; I'll point you to someone good if you need them. More questions? <a href="faq.html">Read the FAQ</a>.</p>
@@ -389,7 +449,7 @@ a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4p
       <div><h3>Talk</h3><p>What you do, who calls you, and what you want people to do when they land.</p></div>
       <div><h3>Build</h3><p>A real draft you can click through on your own phone, shaped by your logo, colours and photos.</p></div>
       <div><h3>Launch</h3><p>Live on your domain, with a clean handoff. The site and everything in it are yours.</p></div>
-      <div><h3>Keep it fresh</h3><p>Optional care plan: up to 4 small updates a month, like hours, photos and prices.</p></div>
+      <div><h3>Keep it fresh</h3><p>Optional care plan from $49 a month for updates like hours, photos and prices.</p></div>
     </div>
   </div>
 </section>
