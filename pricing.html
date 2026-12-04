@@ -306,6 +306,13 @@ a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4p
 .cgrid4{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:1060px){.cgrid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cgrid4{grid-template-columns:minmax(0,1fr)}}
+
+.seo{margin-top:16px;background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:22px 24px}
+.seo h4{margin:0 0 6px;font-size:18px}
+.seo p{margin:0;color:var(--soft)}
+.seo ul{margin:12px 0 12px;padding-left:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 28px}
+@media(max-width:760px){.seo ul{grid-template-columns:minmax(0,1fr)}}
+.seo .seo-more{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -371,7 +378,7 @@ a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4p
     </div>
     <div class="care" id="sizes">
       <h3>Build sizes</h3>
-      <p class="sub">Pick the size that fits. Every size includes the design, an estimate or contact form, call and text buttons, and the domain hookup.</p>
+      <p class="sub">Pick the size that fits. Every size includes the design, an estimate or contact form, call and text buttons, the domain hookup and basic SEO.</p>
       <div class="cgrid3 cgrid4">
         <div class="tier">
           <h4>One Page</h4>
@@ -407,6 +414,18 @@ a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4p
             <li><strong>Up to 20 pages</strong></li>
           </ul>
         </div>
+      </div>
+      <div class="seo">
+        <h4>Basic SEO, included with every build</h4>
+        <p>Set up once at launch, so Google can find, read and trust your site from day one.</p>
+        <ul>
+          <li>A title and description written for every page</li>
+          <li>Your business details in the format Google reads: name, phone, hours and service area</li>
+          <li>A sitemap, submitted to Google Search Console</li>
+          <li>Fast on phones, with a preview that looks right when your link is texted or shared</li>
+          <li>Linked to your Google Business Profile, if you have one</li>
+        </ul>
+        <p class="seo-more">Want to show up in more towns? <strong>Be Found</strong> adds town pages, how-to posts and a full Google Business Profile setup.</p>
       </div>
       <p class="fine">Extra pages are $350 each. Over 20 pages gets a custom quote, built in phases. Town pages and blog posts for Google are part of Be Found, not the build.</p>
     </div>
