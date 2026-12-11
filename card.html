@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>G · Brand by G</title>
+<meta name="description" content="George Blanchard Jr. (G) · Web design, SEO and brand identity for local businesses in Connecticut. Save my contact, call, text or email.">
+<meta property="og:title" content="G · Brand by G">
+<meta property="og:description" content="Web design, SEO and brand identity for local businesses. Tap to save my contact.">
+<meta property="og:image" content="https://b0to1q.github.io/BRAND-BY-G/og.png?v=6">
+<meta property="og:url" content="https://b0to1q.github.io/BRAND-BY-G/card.html">
+<meta name="theme-color" content="#151715">
+<link rel="canonical" href="https://b0to1q.github.io/BRAND-BY-G/card.html">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo.woff2?v=2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter.woff2?v=2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2?v=2) format("woff2");font-weight:400 900;font-stretch:100% 125%;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2?v=2) format("woff2");font-weight:400 600;font-display:swap}
+:root{--ink:#151715;--cream:#EEEAE2;--acc:#E0592A;--bg:#0F110F;--fg:#ECE8E0;--soft:#A7AAA3;--btn:#1E211E;--rule:#2E322E;color-scheme:dark light}
+@media (prefers-color-scheme:light){:root{--bg:#E6E1D7;--fg:#151715;--soft:#545852;--btn:#F4F1EA;--rule:#CFC9BC}}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:max(24px,env(safe-area-inset-top)) 18px max(24px,env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+main{width:min(560px,100%);display:flex;flex-direction:column;align-items:center;gap:22px}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.scene{width:100%;perspective:1400px;container-type:inline-size}
+.card{position:relative;width:100%;aspect-ratio:1.75;transform-style:preserve-3d;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;outline:none;border-radius:4.5cqi;will-change:transform}
+.card:active{cursor:grabbing}
+.card:focus-visible{box-shadow:0 0 0 3px var(--acc)}
+.face{position:absolute;inset:0;border-radius:4.5cqi;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;box-shadow:0 2cqi 6cqi -2cqi rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.1)}
+.front{background:var(--ink);color:#ECE8E0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4cqi}
+.back{background:var(--cream);color:var(--ink);transform:rotateY(180deg);display:flex;align-items:center;justify-content:space-between;gap:4cqi;padding:8cqi 8cqi 7.5cqi}
+.logo{margin:0;font-family:Archivo,"Arial Black",sans-serif;font-weight:900;font-stretch:118%;font-size:10.2cqi;letter-spacing:-.03em;line-height:1}
+.dot{color:var(--acc)}
+.tag{margin:0;font-size:3.1cqi;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#A7AAA3}
+.glare{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,var(--ga,0)) 50%,transparent 70%);background-size:250% 100%;background-position:var(--gx,50%) 0;mix-blend-mode:screen}
+.back .glare{mix-blend-mode:soft-light}
+.info{min-width:0;display:flex;flex-direction:column}
+.name{margin:0;font-size:4.8cqi;font-weight:600;letter-spacing:-.01em}
+.svc{margin:1.2cqi 0 0;font-size:3.1cqi;font-weight:600;white-space:nowrap}
+.svc span{color:var(--acc)}
+.ph{margin:4.4cqi 0 0;font-family:Archivo,"Arial Black",sans-serif;font-weight:900;font-stretch:112%;font-size:5.2cqi;letter-spacing:-.02em;white-space:nowrap}
+.sm{margin:.9cqi 0 0;font-size:3.1cqi;color:#2E312D}
+.sm.loc{color:#545852}
+.qr{flex:none;display:flex;flex-direction:column;align-items:center;gap:1.4cqi}
+.qr img{width:22cqi;height:22cqi;display:block}
+.qr p{margin:0;font-size:3.1cqi;font-weight:600}
+.hint{margin:-6px 0 0;font-size:13px;color:var(--soft);display:flex;align-items:center;gap:8px}
+.hint svg{width:18px;height:18px}
+.acts{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.acts a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 14px;border-radius:14px;background:var(--btn);color:var(--fg);text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--rule);white-space:nowrap}
+.acts a svg{width:18px;height:18px;flex:none}
+.acts a.pri{grid-column:1/-1;background:var(--acc);border-color:var(--acc);color:#fff}
+.acts a:hover{border-color:var(--fg)}
+.acts a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (min-width:620px){.acts{grid-template-columns:repeat(4,minmax(0,1fr))}.acts a.pri{grid-column:1/-1}.acts a{padding:0 10px;gap:6px;font-size:14px}}
+.foot{font-size:12px;color:var(--soft);margin:4px 0 0}
+.foot a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+  <h1>George Blanchard Jr. · Brand by G</h1>
+  <div class="scene">
+    <div class="card" id="card" role="button" tabindex="0" aria-label="Business card. Press Enter to flip it, or swipe to spin it." aria-describedby="cardtext">
+      <div class="face front" aria-hidden="true">
+        <p class="logo">Brand by G<span class="dot">.</span></p>
+        <p class="tag">Be found · Be trusted · Be chosen</p>
+        <div class="glare"></div>
+      </div>
+      <div class="face back" id="cardtext">
+        <div class="info">
+          <p class="name">George Blanchard Jr.</p>
+          <p class="svc">Web design <span>·</span> SEO <span>·</span> Brand identity</p>
+          <p class="ph">(203) 872-4239</p>
+          <p class="sm">George.Blanchard91@gmail.com</p>
+          <p class="sm loc">Plantsville, Connecticut</p>
+        </div>
+        <div class="qr"><img src="img/qr-site.svg" alt="QR code to the Brand by G website"><p>See my work</p></div>
+        <div class="glare"></div>
+      </div>
+    </div>
+  </div>
+  <p class="hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M15 7l5 5-5 5M9 7l-5 5 5 5"/></svg>Swipe to spin · tap to flip</p>
+  <nav class="acts" aria-label="Contact G">
+    <a class="pri" href="card.vcf" download="George-Blanchard-Brand-by-G.vcf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>Save my contact</a>
+    <a href="tel:+12038724239"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+    <a href="sms:+12038724239"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a>
+    <a href="mailto:George.Blanchard91@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Email</a>
+    <a href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>See my work</a>
+  </nav>
+  <p class="foot">Brand by G<span class="dot">.</span> · Built right. Owned by you.</p>
+</main>
+<script>
+(() => {
+  const card = document.getElementById('card');
+  const glares = card.querySelectorAll('.glare');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let rot = 0, tilt = 0, vel = 0, tvel = 0, target = 0, anim = 0;
+  let drag = null;
+  const draw = () => {
+    card.style.transform = `rotateX(${tilt.toFixed(2)}deg) rotateY(${rot.toFixed(2)}deg)`;
+    const a = ((rot % 360) + 360) % 360, edge = Math.abs(Math.sin(a * Math.PI / 180));
+    glares.forEach(g => { g.style.setProperty('--gx', (50 + Math.sin(a * Math.PI / 90) * 50).toFixed(1) + '%'); g.style.setProperty('--ga', (0.04 + edge * 0.22).toFixed(3)); });
+  };
+  const loop = (t0 => { let last = 0; return function step(t) {
+    const dt = Math.min(32, last ? t - last : 16) / 1000; last = t;
+    // spring toward the target face, and level the tilt
+    const k = 60, c = 2 * Math.sqrt(k) * 0.72;
+    vel += ((target - rot) * k - vel * c) * dt;
+    rot += vel * dt;
+    tvel += ((0 - tilt) * 90 - tvel * 14) * dt;
+    tilt += tvel * dt;
+    draw();
+    if (Math.abs(target - rot) < 0.05 && Math.abs(vel) < 0.5 && Math.abs(tilt) < 0.05) { rot = target; tilt = 0; draw(); anim = 0; last = 0; return; }
+    anim = requestAnimationFrame(step);
+  }; })();
+  const go = () => { if (still) { rot = target; tilt = 0; draw(); return; } if (!anim) anim = requestAnimationFrame(loop); };
+  const flip = dir => { target = Math.round(target / 180) * 180 + 180 * (dir || 1); vel = 0; go(); };
+
+  card.addEventListener('pointerdown', e => {
+    if (e.button !== 0) return;
+    cancelAnimationFrame(anim); anim = 0;
+    drag = {x: e.clientX, y: e.clientY, r: rot, t: performance.now(), lx: e.clientX, lt: performance.now(), v: 0, moved: false, id: e.pointerId, horiz: null};
+  });
+  card.addEventListener('pointermove', e => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (drag.horiz === null && Math.hypot(dx, dy) > 6) { drag.horiz = Math.abs(dx) > Math.abs(dy); if (drag.horiz) card.setPointerCapture(e.pointerId); }
+    if (!drag.horiz) return;
+    drag.moved = true;
+    const w = card.offsetWidth || 1, now = performance.now();
+    rot = drag.r + dx / w * 200;
+    tilt = Math.max(-10, Math.min(10, -dy / w * 30));
+    const inst = (e.clientX - drag.lx) / w * 200 / Math.max(1, now - drag.lt) * 1000;
+    drag.v = drag.v * 0.6 + inst * 0.4; drag.lx = e.clientX; drag.lt = now;
+    draw();
+  });
+  const end = e => {
+    if (!drag || (e.pointerId !== undefined && e.pointerId !== drag.id)) return;
+    const d = drag; drag = null;
+    if (!d.moved) { if (e.type === 'pointerup' && performance.now() - d.t < 400) flip(1); return; }
+    // throw: carry the swipe's speed, then settle on the nearest face
+    vel = still ? 0 : d.v;
+    const projected = rot + d.v * 0.35;
+    target = Math.round(projected / 180) * 180;
+    if (target === Math.round(d.r / 180) * 180 && Math.abs(d.v) > 250) target += 180 * Math.sign(d.v);
+    go();
+  };
+  card.addEventListener('pointerup', end);
+  card.addEventListener('pointercancel', end);
+  card.addEventListener('lostpointercapture', end);
+  card.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); flip(1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); flip(-1); }
+  });
+  draw();
+  // a small spin on arrival, so people know it moves
+  if (!still) setTimeout(() => { if (!drag && rot === 0) { vel = 520; target = 0; go(); } }, 700);
+})();
+</script>
+</body>
+</html>
